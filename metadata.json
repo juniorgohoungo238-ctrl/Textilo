@@ -1,0 +1,6 @@
+{
+  "name": "TEXTILO",
+  "description": "TEXTILO — Tous vos outils, une seule plateforme. Boîte à outils numérique gratuite pour compter, nettoyer, convertir, comparer vos textes et générer des QR codes directement dans votre navigateur.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
