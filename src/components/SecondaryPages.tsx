@@ -126,14 +126,26 @@ export function ContactPage({ onNavigate }: { onNavigate: (route: PageRoute) => 
       subtitle="Utilisez ce formulaire pour préparer un message structuré concernant l’utilisation de TEXTILO."
       onNavigate={onNavigate}
     >
-      <InteractiveForm
+      <div className="bg-white rounded-2xl border border-[#151B3D]/10 p-6 sm:p-8 space-y-4">
+  <h2 className="text-xl font-bold text-[#151B3D]">Nous écrire</h2>
+  <p className="text-[#151B3D]/75 leading-relaxed">
+    Pour toute question, suggestion ou signalement, écrivez-nous par e-mail.
+  </p>
+  <a
+    href="mailto:Textilocontact@gmail.com"
+    className="inline-flex items-center px-5 py-3 rounded-xl text-sm font-semibold bg-[#151B3D] text-white"
+  >
+    Textilocontact@gmail.com
+  </a>
+</div>
+      {/*<InteractiveForm
         formType="contact"
         title="Préparer un message de contact"
         submitLabel="Valider et enregistrer localement"
         subjectPlaceholder="Ex : Question sur l'utilisation du comparateur"
         messagePlaceholder="Décrivez votre demande de manière claire et précise..."
         categories={['Question générale', 'Utilisation des outils', 'Partenariat / Éditorial', 'Autre']}
-      />
+      />*/}
     </PageLayout>
   );
 }
