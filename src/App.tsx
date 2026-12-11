@@ -25,6 +25,37 @@ const TOOL_IDS: ToolId[] = ['compteur', 'nettoyeur', 'convertisseur', 'comparate
 function routeToHash(route: PageRoute): string {
   switch (route.type) {
     case 'home':
+      return '/';
+    case 'tools':
+      return `/outils/${route.toolId}`;
+    case 'about':
+      return '/a-propos';
+    case 'contact':
+      return '/contact';
+    case 'faq':
+      return '/faq';
+    case 'help':
+      return '/centre-aide';
+    case 'guide':
+      return '/guide';
+    case 'suggestions':
+      return '/suggestions';
+    case 'report':
+      return '/signaler-un-probleme';
+    case 'privacy':
+      return '/confidentialite';
+    case 'cookies':
+      return '/cookies';
+    case 'terms':
+      return '/conditions-utilisation';
+    case 'legal':
+      return '/mentions-legales';
+    case 'not-found':
+      return route.path;
+  }
+}
+  switch (route.type) {
+    case 'home':
       return '#/';
     case 'tools':
       return `#/outils/${route.toolId}`;
